@@ -1,0 +1,33 @@
+:root[data-theme="ocean"] {
+  /* Surfaces */
+  --surface-bg: var(--ocean-navy-900);
+  --surface-panel: var(--ocean-navy-800);
+  --surface-card: rgba(25, 60, 90, 0.9); /* navy-700 with softness for cards */
+  --surface-hero: linear-gradient(145deg, rgba(15, 42, 67, 0.96), rgba(25, 60, 90, 0.82));
+  --surface-overlay: rgba(10, 28, 46, 0.7);
+  --surface-contrast: var(--ocean-cloud-50);
+
+  /* Text */
+  --text-primary: var(--ocean-cloud-100);
+  --text-muted: rgba(232, 238, 244, 0.7);
+  --text-inverse: var(--ocean-navy-900);
+
+  /* Accent */
+  --accent: var(--ocean-teal-500);
+  --accent-hover: var(--ocean-teal-400);
+  --accent-soft: rgba(74, 197, 207, 0.16); /* aqua-300 wash */
+
+  /* Borders */
+  --border-default: rgba(232, 238, 244, 0.08);
+  --border-strong: rgba(74, 197, 207, 0.35);
+  --border-accent: rgba(31, 167, 178, 0.65);
+
+  /* Depth & focus */
+  --shadow-soft: 0 30px 60px rgba(10, 28, 46, 0.55);
+  --shadow-strong: 0 25px 50px rgba(10, 28, 46, 0.7);
+  --focus-ring: 0 0 0 3px rgba(74, 197, 207, 0.45);
+
+  /* Badges & chips */
+  --tag-bg: rgba(118, 214, 220, 0.2); /* aqua-200 */
+  --pill-bg: rgba(255, 255, 255, 0.08);
+}

@@ -5,10 +5,6 @@
   max-width: var(--content-width);
   margin: 0 auto;
   padding: var(--space-container-padding);
-  background: var(--surface-conteneur-bg);
-  border-radius: calc(var(--hero-radius) * 0.6);
-  border: var(--border-width-hairline) solid var(--surface-conteneur-border);
-  box-shadow: var(--surface-conteneur-shadow);
 }
 
 .conteneur > * + * {
@@ -19,4 +15,12 @@
   .conteneur {
     padding: var(--space-container-padding-compact);
   }
+}
+
+.has-card-style {
+  background: var(--surface-conteneur-bg);
+  border-radius: calc(var(--hero-radius) * 0.6);
+  border: var(--border-width-hairline) solid var(--surface-conteneur-border);
+  box-shadow: var(--surface-conteneur-shadow);
+
 }

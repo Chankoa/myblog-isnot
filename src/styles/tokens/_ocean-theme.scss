@@ -1,0 +1,22 @@
+/* Palette source : thème "Ocean" (noms sémantiques par teinte + déclinaisons) */
+:root {
+    /* Navy (fond profond, surfaces principales) */
+    --ocean-navy-900: rgba(10, 28, 46, 1); /* dark navy */
+    --ocean-navy-800: rgba(15, 42, 67, 1); /* base navy */
+    --ocean-navy-700: rgba(25, 60, 90, 1); /* mid navy */
+
+    /* Teal (accents, boutons) */
+    --ocean-teal-600: rgba(19, 145, 155, 1); /* base teal */
+    --ocean-teal-500: rgba(31, 167, 178, 1); /* bright teal */
+    --ocean-teal-400: rgba(53, 189, 200, 1); /* light teal */
+
+    /* Aqua (hover, badges, highlights) */
+    --ocean-aqua-400: rgba(44, 177, 188, 1); /* base aqua */
+    --ocean-aqua-300: rgba(74, 197, 207, 1); /* mid aqua */
+    --ocean-aqua-200: rgba(118, 214, 220, 1); /* light aqua */
+
+    /* Neutres clairs (texte inversé, fonds de cartes) */
+    --ocean-cloud-100: rgba(232, 238, 244, 1); /* cloud */
+    --ocean-cloud-50: rgba(245, 247, 250, 1);  /* off-white */
+    --ocean-white: rgba(255, 255, 255, 1);      /* pure white */
+}

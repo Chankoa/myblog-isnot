@@ -43,8 +43,8 @@ const textCase = "Uppercase";
     </ul>
 
     <p>Voici mes compétences :</p>
-    <ul>
-        {skills.map((skill) => <li class="skill">{skill}</li>)}
+    <ul class="pills">
+        {skills.map((skill) => <li class="pill">{skill}</li>)}
     </ul>
 
     {happy && <p>Je suis heureux d'apprendre Astro !</p>}

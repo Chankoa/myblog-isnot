@@ -84,7 +84,9 @@
   gap: var(--space-sm);
 }
 
-.pills {
+.pill {
+  display: inline-flex;
+  margin: 0 var(--space-xs) var(--space-md) 0;
   padding: var(--space-3xs) var(--space-sm);
   border-radius: var(--radius-pill);
   background: var(--clr-tag-bg);

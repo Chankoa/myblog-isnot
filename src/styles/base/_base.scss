@@ -20,9 +20,14 @@ body {
   color: var(--clr-text);
 }
 
+li {
+  margin-left: var(--space-sm);
+}
+
 h1 {
   margin: 0 0 var(--space-sm);
   font-size: clamp(2.2rem, 4vw, 3.65rem);
+  color: var(--clr-headings);
   letter-spacing: -0.02em;
 }
 
@@ -31,4 +36,15 @@ img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+a:not(.site-logo) {
+  color:  var(--clr-accent);
+  transition: color .25s ease-in-out;
+  text-decoration: none;
+}
+
+a:not(.site-logo):hover {
+  color:  var(--clr-accent-hover);
+  transition: color .25s ease-in-out;
 }
